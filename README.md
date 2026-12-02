@@ -1,6 +1,11 @@
 # Battle Arena Elements
- 
+
 A turn-based console battle game developed in Java, where players choose a character with unique abilities and fight against a computer-controlled opponent.
+
+> **Note:** This repository is a personal fork of a group project originally developed by Laura Qüesta, Karolina Huang, and Lovisa Stålnacke.
+> I am actively expanding this version on my own to explore new Java concepts and build additional features.
+
+![Status](https://img.shields.io/badge/Status-In%20development-green)
 
 ## Features
 
@@ -40,13 +45,15 @@ During the development of this project, our team focused on writing clean, modul
 * **Client-Server Communication:** Implementing a TCP socket connection between the game client and a standalone server to handle data persistence outside the main application lifecycle.
 * **Team Collaboration:** Managing version control, code reviews, and merging features collaboratively using Git and GitHub.
 
-## Future Improvements
+## Personal Roadmap & Planned Improvements
 
-* **Networked Multiplayer (PvP):** Expand the client-server architecture to support two-player battles over the network. Since the match history already abstracts the adversary as an `Opponent`, the data model is prepared for this transition.
-* **Leaderboards & Statistics:** Leverage the centrally stored match data on the server to calculate win rates and display a leaderboard of top players.
-* **Scalable Character Configuration:** Add more playable characters and centralize their base stats (such as HP and damage ranges) using Java `Enum`s to improve scalability and maintainability.
-* **Advanced Combat Mechanics:** Introduce dynamic battle mechanics—such as *Critical Hits* or a *Dodge* chance triggered at low HP—to add more depth and unpredictability to fights.
-* **Sequential Default Naming:** Upgrade the fallback naming system with an auto-incrementing counter (e.g., `Gamer 1`, `Gamer 2`) instead of a static default name when a player skips entering an alias.
+Building upon the original group project, I am currently working on implementing the following features:
+
+- [ ] **Networked Multiplayer (PvP):** Expand the client-server architecture to support two-player battles over the network.
+- [ ] **Leaderboards & Statistics:** Leverage the centrally stored match data on the server to calculate win rates and display a leaderboard.
+- [ ] **Scalable Character Configuration:** Add more playable characters and centralize their base stats using Java `Enum`s.
+- [ ] **Advanced Combat Mechanics:** Introduce dynamic battle mechanics such as *Critical Hits* or a *Dodge* chance at low HP.
+- [ ] **Sequential Default Naming:** Upgrade the fallback naming system with an auto-incrementing counter (e.g., `Gamer 1`, `Gamer 2`).
 
 ## Prerequisites
 
